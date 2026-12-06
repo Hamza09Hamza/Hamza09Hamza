@@ -15,6 +15,7 @@ I build production-focused **web, mobile, AI, and integration systems**—from m
 ## About me
 
 - Based in **Blida, Algeria**.
+- Software Developer at **Groupe SIM** since November 2025, working on SimChat (mobile, desktop and real-time backend) and applied AI tools.
 - Full-stack developer working on **AI projects, Automation, and software engineering**.
 - Master's graduate in **Intelligent Information Systems**, focused on machine learning, deep learning, NLP, and data mining.
 - Experienced across the complete product lifecycle: **architecture, AI/ML, APIs, databases, frontend, mobile, deployment, and system integration**.
@@ -40,7 +41,9 @@ A multilingual analytics assistant supporting French, English, Arabic, and Alger
 
 A laboratory integration bridge that receives analyzer results over TCP, handles machine-specific protocols and decoding rules, maps test codes, stores normalized results in PostgreSQL, and provides administration tools.
 
-`Python` · `Flask` · `PostgreSQL` · `ASTM` · `HL7 MLLP` · `TCP Integration`. `Pandas` · `scikit-learn` · `GeoPandas` · `Machine Learning` · `Data Mining`
+Six analyzers (Sysmex, bioMérieux Mini VIDAS, Selectra and others) across four wire protocols, each on its own listener.
+
+`Python` · `Flask` · `PostgreSQL` · `ASTM` · `HL7 MLLP` · `TCP Integration`
 
 ### [WhatsApp-like Communication Server](https://github.com/Hamza09Hamza/relay-server)
 
@@ -49,10 +52,17 @@ A real-time messaging and calling backend with private and group chat, delivery/
 `Node.js` · `Express` · `Socket.IO` · `Mediasoup` · `PostgreSQL` · `FFmpeg`
 
 
+### More projects
+
+- [Client-Patient](https://github.com/Hamza09Hamza/Client-Patient): patient lab-results portal with authenticated PDF access and revocable single-report QR sharing (`Next.js` · `Prisma` · `PostgreSQL`)
+- [Licence-Plate-Reader](https://github.com/Hamza09Hamza/Licence-Plate-Reader): real-time plate recognition with detection, tracking, OCR and multi-frame voting (`YOLO` · `ByteTrack` · `OCR`)
+- [MRI-scans](https://github.com/Hamza09Hamza/MRI-scans): four-class brain-MRI tumour classifier with documented evaluation limits (`PyTorch` · `ResNet50`)
+- [ForestFirePrediction](https://github.com/Hamza09Hamza/ForestFirePrediction): ~314k-record geospatial and climate pipeline with supervised and clustering model comparisons (`scikit-learn` · `GeoPandas`)
+
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,flutter,nodejs,express,flask,fastapi,postgres,mongodb,firebase,docker,linux,git,pytorch,tensorflow&perline=9" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,electron,nodejs,express,flask,fastapi,postgres,redis,docker,nginx,linux,git,pytorch,sklearn&perline=9" alt="Technology icons" />
 </p>
 
 <p align="center">
